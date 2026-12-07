@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Above The Clouds | Aerial Photography &amp; Cinematic Drone Videography</title>
-<meta name="description" content="Above The Clouds offers professional aerial photography and cinematic drone videography in Kings Hill, Kent, UK. View packages from £300 and book your date online.">
+<meta name="description" content="Above The Clouds offers professional aerial photography and cinematic drone videography in Kings Hill, Kent, UK. View packages from £30 and book your date online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap">
 <style>
@@ -112,12 +112,22 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 .cg button.tod{border-color:var(--ln)}
 .calsel{margin-top:16px;font-size:14px;color:var(--si);min-height:24px}
 .calnote{font-size:12px;color:var(--mu);margin-top:6px}
+.fd{position:absolute;top:16px;right:16px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);border:1px solid var(--sky);padding:4px 10px;background:rgba(127,184,230,.08)}
+.calwrap{display:grid;grid-template-columns:1.6fr 1fr;gap:28px}.calR{border-left:1px solid var(--ln);padding-left:24px}@media(max-width:700px){.calwrap{grid-template-columns:1fr}.calR{border-left:0;border-top:1px solid var(--ln);padding:20px 0 0}}.clk{display:flex;align-items:center;gap:10px;color:var(--sky);font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}.slots{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;align-content:start}.slots button{background:none;border:1px solid var(--ln);color:var(--tx);padding:10px 0;font:inherit;font-size:14px;cursor:pointer}.slots button:hover{border-color:var(--sky)}.slots button.sel{background:var(--sky);border-color:var(--sky);color:#05070b;font-weight:500}
+.wx{border-bottom:1px solid var(--ln);padding-bottom:18px;margin-bottom:18px}.wxn{display:flex;align-items:center;gap:14px;color:var(--sky)}.wxn b{font:500 30px "Cormorant Garamond",Georgia,serif;color:var(--tx)}.wxd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.wxc{border:1px solid var(--ln);padding:8px 4px;text-align:center;font-size:11px;color:var(--si);display:flex;flex-direction:column;align-items:center;gap:4px}.wxc svg{color:var(--sky)}
+.pay{display:flex;gap:12px;flex-wrap:wrap}.pb{position:relative;margin:0;cursor:pointer}.pb input{position:absolute;opacity:0;width:1px;height:1px}.pb span{display:inline-block;padding:14px 30px;border:1px solid var(--si);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--tx);transition:.3s}.pb:hover span{border-color:var(--sky)}.pb input:checked+span{background:var(--sky);border-color:var(--sky);color:#05070b;font-weight:500}.pb input:focus-visible+span{outline:2px solid var(--sky);outline-offset:2px}
+.tab,.mb{display:none}
+@media(max-width:820px){.wrap{padding:0 18px}nav{backdrop-filter:none}.navbook{display:none}.logo{font-size:17px}
+.tab{display:block;position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:31;writing-mode:vertical-rl;background:rgba(11,15,22,.92);color:var(--si);border:1px solid var(--ln);border-right:0;padding:18px 8px;font:12px Inter,sans-serif;letter-spacing:.25em;text-transform:uppercase;cursor:pointer;transition:right .35s}
+nav ul{display:flex;flex-direction:column;justify-content:center;gap:0;position:fixed;top:0;right:0;bottom:0;width:min(220px,62vw);margin:0;padding:calc(20px + env(safe-area-inset-top,0px)) 0 20px;background:var(--bg2);border-left:1px solid var(--ln);z-index:30;font-size:13px;overflow-y:auto;transform:translateX(100%);transition:transform .35s}
+nav.open ul{transform:none}nav.open .tab{right:min(220px,62vw)}
+nav ul li{border-bottom:1px solid var(--ln)}nav ul li:last-child{border-bottom:0}nav ul a{display:block;padding:18px 24px}.mb{display:block}.mb a{color:var(--sky)}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><a href="#top" class="logo">Above The Clouds</a>
-<ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul>
-<a href="#book" class="btn" style="padding:10px 20px">Book Now</a></div></nav>
+<ul><li><a href="#top">Home</a></li><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li><li class="mb"><a href="#book">Book Now</a></li></ul>
+<a href="#book" class="btn navbook" style="padding:10px 20px">Book Now</a><button class="tab" id="tb" type="button" aria-expanded="false" aria-label="Menu">Menu</button></div></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <div class="eyebrow">Aerial Photography &amp; Cinematic Drone Videography</div>
@@ -143,15 +153,15 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 <div class="eyebrow rev">Our Packages</div><h2 class="rev">Clear pricing. Exceptional results.</h2>
 <p class="lead rev">Choose the package that suits your project, then request your date below.</p>
 <div class="plans">
-<div class="plan rev"><h3>Essential</h3><div class="price">£300</div><ul>
+<div class="plan rev"><span class="fd">Free delivery</span><h3>Essential</h3><div class="price">£30</div><ul>
 <li>Up to 15 minutes of flight time</li><li>5 edited aerial photographs</li><li>1 edited video up to 30 seconds</li><li>Basic colour correction</li><li>HD delivery</li><li>1 round of minor edits</li></ul>
-<a href="#book" data-pkg="Essential – £300" class="btn">Book Essential</a></div>
-<div class="plan pop rev"><span class="tag">Most Popular</span><h3>Professional</h3><div class="price">£900</div><ul>
+<a href="#book" data-pkg="Essential – £30" class="btn">Book Essential</a></div>
+<div class="plan pop rev"><span class="tag">Most Popular</span><span class="fd">Free delivery</span><h3>Professional</h3><div class="price">£50</div><ul>
 <li>Up to 30 minutes of flight time</li><li>15 edited aerial photographs</li><li>1 promotional video up to 60 seconds</li><li>2 social media clips</li><li>Professional colour grading</li><li>Music and titles</li><li>2 rounds of minor edits</li></ul>
-<a href="#book" data-pkg="Professional – £900" class="btn fill">Book Professional</a></div>
-<div class="plan prem rev"><span class="tag s">Premium</span><h3>Cinematic</h3><div class="price">£1,500</div><ul>
+<a href="#book" data-pkg="Professional – £50" class="btn fill">Book Professional</a></div>
+<div class="plan prem rev"><span class="tag s">Premium</span><span class="fd">Free delivery</span><h3>Cinematic</h3><div class="price">£60</div><ul>
 <li>Up to 45 minutes of flight time</li><li>25 edited aerial photographs</li><li>1 cinematic film up to 90 seconds</li><li>3 social media clips</li><li>Advanced colour grading</li><li>Custom branded intro and outro</li><li>Priority editing</li><li>3 rounds of minor edits</li></ul>
-<a href="#book" data-pkg="Cinematic – £1,500" class="btn">Book Cinematic</a></div>
+<a href="#book" data-pkg="Cinematic – £60" class="btn">Book Cinematic</a></div>
 </div></div></section>
 
 <section id="portfolio"><div class="wrap">
@@ -170,12 +180,13 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 </div></section>
 
 <section id="about"><div class="wrap about">
-<div><div class="eyebrow rev">About Us</div><h2 class="rev">A new perspective. A new experience.</h2>
-<p class="rev">Above The Clouds is a passionate aerial photography and videography brand focused on capturing locations, properties and businesses from unique perspectives. We believe the view from above reveals what the ground hides: scale, character and beauty.</p>
-<p class="rev">Every project is approached with creativity, close attention to detail and a professional, friendly service from first enquiry to final delivery.</p></div>
-<div class="vals rev"><div><h3>Creativity</h3><p>Considered angles and cinematic movement that make your subject stand out.</p></div>
-<div><h3>Attention to detail</h3><p>Careful planning, precise flying and meticulous editing.</p></div>
-<div><h3>Professional service</h3><p>Clear communication, reliable delivery and a smooth booking process.</p></div></div>
+<div><div class="eyebrow rev">About Us</div><h2 class="rev">Who we are</h2>
+<p class="rev">We are a business that formed recently, with two teenagers and an idea. We spent two days researching jobs and eventually stumbled upon this. We needed an excuse to use the drone, as it was collecting dust, and we just knew this business idea was right.</p>
+<p class="rev">We decided to go out and fly and try to gain experience. The videos you see are very recent and took time to get. Thank you for reading this part of our story. It’s not quite over yet.</p>
+<p class="rev" style="color:var(--si);font:500 26px/1.3 'Cormorant Garamond',Georgia,serif;margin-top:28px">Your pleasure,<br>Jude and Frankie</p></div>
+<div class="vals rev"><div><h3>Equipment we use</h3><p>We use a DJI Mini SE 2, a drone with a great camera and easy controls, ideal for efficient videos and worth the price.</p></div>
+<div><h3>Our approach to safety</h3><p>We are a very safe business and think of our customers before ourselves. We have a good reputation and are well trusted. Our top priority is getting your videos to you as quickly as we can.</p></div>
+<div><h3>Why customers should choose us</h3><p>We are a well-priced business that makes sure you are the priority. We have a great reputation and are a very reliable business.</p></div></div>
 </div></section>
 
 <section id="book"><div class="wrap" style="max-width:820px">
@@ -187,17 +198,18 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 <div><label for="p">Phone number</label><input id="p" type="tel" autocomplete="tel"></div>
 <div><label for="t">Type of project</label><select id="t"><option>Property</option><option>Landscape</option><option>Coastline</option><option>Business / brand</option><option>Social media content</option><option>Other</option></select></div>
 <div><label for="d">Preferred date</label><input id="d" readonly placeholder="Choose a date in the calendar below"></div>
-<div><label for="k">Package</label><select id="k"><option>Essential – £300</option><option>Professional – £900</option><option>Cinematic – £1,500</option><option>Not sure yet</option></select></div>
+<div><label for="k">Package</label><select id="k"><option>Essential – £30</option><option>Professional – £50</option><option>Cinematic – £60</option><option>Not sure yet</option></select></div>
 <div class="full"><label>Select your preferred date</label>
-<div class="calbox"><div class="calh"><button type="button" id="calP" aria-label="Previous month">‹</button><b id="calT"></b><button type="button" id="calN" aria-label="Next month">›</button></div>
-<div class="cg" id="calG"></div>
+<div class="calbox"><div class="calwrap"><div class="calL"><div class="calh"><button type="button" id="calP" aria-label="Previous month">‹</button><b id="calT"></b><button type="button" id="calN" aria-label="Next month">›</button></div>
+<div class="cg" id="calG"></div></div><div class="calR"><div class="wx"><div class="wxn"><span id="wxI"></span><div><b id="wxT">--</b><div class="calnote" id="wxD" style="margin:0">Kings Hill, Kent</div></div></div><div class="wxd" id="wxF"></div><div class="calnote" id="wxS"></div></div><div class="clk"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Choose a time</span></div><div class="slots" id="calSl"><div class="calnote">Select a date first.</div></div></div></div>
 <div class="calsel" id="calS">No date selected yet.</div>
-<div class="calnote">Shoots are available in Kings Hill, Kent, UK only. Dates are requests and are confirmed by email before a booking is final.</div></div></div>
+<div class="calnote">Weekends only, Kings Hill, Kent. Full booking information is at the bottom of the page.</div></div></div>
+<div class="full"><label>How would you like to pay?</label><div class="pay"><label class="pb"><input type="radio" name="pay" value="Bank transfer" required><span>Bank transfer</span></label><label class="pb"><input type="radio" name="pay" value="Cash"><span>Cash</span></label></div><div class="calnote">Payment details are arranged when your booking is confirmed.</div></div>
 <div class="full"><label for="m">Message</label><textarea id="m"></textarea></div>
 <div class="full"><button class="btn fill" type="submit">Send Enquiry</button></div>
 </form>
-<div class="ok" id="ok" role="status"><b>One last step.</b> Your enquiry is ready. Press the button to open it in your email app, then hit send so it reaches us at abovetheclouds@gmail.com.<br><a class="btn fill" id="mailA" href="#" target="_blank" rel="noopener" style="margin-top:16px">Open Email to Send</a><div class="calnote" style="margin-top:14px">Button not working? Copy the text below and email it to abovetheclouds@gmail.com.</div><textarea id="mailT" readonly style="margin-top:8px"></textarea></div>
-<div class="soc"><a class="btn" href="https://www.instagram.com/abovethecloudsdm" target="_blank" rel="noopener">Instagram</a><a class="btn" href="#">TikTok</a></div>
+<div class="ok" id="ok" role="status"><b>One last step.</b> Your enquiry is ready. Press the button to open it in your email app, then hit send so it reaches us at abovethecloudsdm@gmail.com.<br><a class="btn fill" id="mailA" href="#" target="_blank" rel="noopener" style="margin-top:16px">Open Email to Send</a><div class="calnote" style="margin-top:14px">Button not working? Copy the text below and email it to abovethecloudsdm@gmail.com.</div><textarea id="mailT" readonly style="margin-top:8px"></textarea></div>
+<div class="soc"><a class="btn" href="https://www.instagram.com/abovethecloudsdm" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.tiktok.com/@abovethecloudsdm" target="_blank" rel="noopener">TikTok</a></div>
 </div></section>
 
 <section id="faq"><div class="wrap" style="max-width:820px">
@@ -214,7 +226,8 @@ footer ul{list-style:none;margin:0;padding:0;display:flex;gap:22px;flex-wrap:wra
 
 <footer><div class="wrap">
 <div><div class="logo" style="color:var(--tx)">Above The Clouds</div><p style="margin:8px 0 0">Aerial photography &amp; cinematic drone videography.<br>Available in Kings Hill, Kent, UK only.</p></div>
-<ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#book">Contact</a></li><li><a href="https://www.instagram.com/abovethecloudsdm" target="_blank" rel="noopener">Instagram</a></li><li><a href="#">TikTok</a></li></ul>
+<ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#book">Contact</a></li><li><a href="https://www.instagram.com/abovethecloudsdm" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@abovethecloudsdm" target="_blank" rel="noopener">TikTok</a></li></ul>
+<div id="bookinfo" style="width:100%;font-size:12px;max-width:780px"><b style="color:var(--si);letter-spacing:.14em;text-transform:uppercase">Booking information</b><br>Weekend bookings only: Friday 5:00pm to 7:00pm, Saturday 10:00am to 5:00pm, Sunday 11:30am to 3:00pm. Available in Kings Hill, Kent, UK only. Christmas, Boxing Day, New Year, Easter weekend, Halloween and Bonfire Night are unavailable. Flights are weather dependent: dates with rain forecast in Kings Hill are closed, and if rain is forecast after you request a date we will contact you to arrange a new one. Date and time are requests and are confirmed by email before a booking is final.</div>
 <div style="width:100%;font-size:12px">© <span id="y">2026</span> Above The Clouds. All rights reserved.</div>
 </div></footer>
 
@@ -227,28 +240,56 @@ document.querySelectorAll(".cat").forEach(function(x){x.classList.remove("on")})
 document.querySelectorAll(".ph").forEach(function(p){p.classList.toggle("hide",b.dataset.c!=="all"&&p.dataset.c!==b.dataset.c)})})});
 document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
 var v=function(i){return document.getElementById(i).value.trim()};
-var body="New enquiry from the Above The Clouds website\n\nName: "+v("n")+"\nEmail: "+v("e")+"\nPhone: "+(v("p")||"Not given")+"\nProject type: "+v("t")+"\nPreferred date: "+(v("d")||"Not chosen")+"\nPackage: "+v("k")+"\n\nMessage:\n"+(v("m")||"(none)");
+var pm=(document.querySelector('input[name=pay]:checked')||{}).value||"Not chosen";
+var body="New enquiry from the Above The Clouds website\n\nName: "+v("n")+"\nEmail: "+v("e")+"\nPhone: "+(v("p")||"Not given")+"\nProject type: "+v("t")+"\nPreferred date: "+(v("d")||"Not chosen")+"\nPackage: "+v("k")+"\nPayment method: "+pm+"\n\nMessage:\n"+(v("m")||"(none)");
 var sub="Enquiry from "+v("n")+" - "+v("k");
-document.getElementById("mailA").href="mailto:abovetheclouds@gmail.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body);
-document.getElementById("mailT").value="To: abovetheclouds@gmail.com\nSubject: "+sub+"\n\n"+body;
+document.getElementById("mailA").href="mailto:abovethecloudsdm@gmail.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body);
+document.getElementById("mailT").value="To: abovethecloudsdm@gmail.com\nSubject: "+sub+"\n\n"+body;
 this.style.display="none";document.getElementById("ok").style.display="block"});
 document.getElementById("y").textContent=new Date().getFullYear();
-(function(){var g=document.getElementById("calG"),t=document.getElementById("calT"),P=document.getElementById("calP"),N=document.getElementById("calN"),S=document.getElementById("calS"),inp=document.getElementById("d");
-var today=new Date();today.setHours(0,0,0,0);var cur=new Date(today.getFullYear(),today.getMonth(),1),max=new Date(today.getFullYear(),today.getMonth()+12,1),sel=null;
+(function(){var g=document.getElementById("calG"),t=document.getElementById("calT"),P=document.getElementById("calP"),N=document.getElementById("calN"),S=document.getElementById("calS"),SL=document.getElementById("calSl"),inp=document.getElementById("d");
+var H={5:[1020,1140],6:[600,1020],0:[690,900]},rain={};
+/* Rain closures: add dates as "YYYY-MM-DD" to close them for bad weather */
+[].forEach(function(k){rain[k]=1});
+function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=(h+l-7*m+114)%31+1;return new Date(y,mo-1,da)}
+function off(d){var m=d.getMonth()+1,n=d.getDate();if((m===12&&(n>=24&&n<=26||n===31))||(m===1&&n===1)||(m===10&&n===31)||(m===11&&n===5)){return true}var df=Math.round((d-easter(d.getFullYear()))/864e5);return df>=-2&&df<=1}
+function key(d){var p=function(x){return(x<10?"0":"")+x};return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())}
+var today=new Date();today.setHours(0,0,0,0);var cur=new Date(today.getFullYear(),today.getMonth(),1),max=new Date(today.getFullYear(),today.getMonth()+12,1),sel=null,tm=null;
 function fmt(d){return d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+function lab(m){var h=Math.floor(m/60),mi=m%60,ap=h>=12?"pm":"am";h=h%12||12;return h+":"+(mi<10?"0":"")+mi+ap}
+function upd(){if(sel){var x=fmt(sel)+(tm!==null?" at "+lab(tm):"");inp.value=x;S.textContent="Selected: "+x}}
+function slots(){SL.innerHTML="";if(!sel){var n=document.createElement("div");n.className="calnote";n.textContent="Select a date first.";SL.appendChild(n);return}
+var h=H[sel.getDay()],m;for(m=h[0];m<=h[1]-60;m+=30){(function(m){var b=document.createElement("button");b.type="button";b.textContent=lab(m);if(tm===m){b.className="sel"}b.addEventListener("click",function(){tm=m;upd();slots()});SL.appendChild(b)})(m)}}
 function draw(){t.textContent=cur.toLocaleDateString("en-GB",{month:"long",year:"numeric"});g.innerHTML="";
 ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].forEach(function(n){var s=document.createElement("span");s.textContent=n;g.appendChild(s)});
-var off=(cur.getDay()+6)%7,days=new Date(cur.getFullYear(),cur.getMonth()+1,0).getDate(),i;
-for(i=0;i<off;i++){g.appendChild(document.createElement("div"))}
+var lead=(cur.getDay()+6)%7,days=new Date(cur.getFullYear(),cur.getMonth()+1,0).getDate(),i;
+for(i=0;i<lead;i++){g.appendChild(document.createElement("div"))}
 for(i=1;i<=days;i++){(function(n){var d=new Date(cur.getFullYear(),cur.getMonth(),n),b=document.createElement("button");b.type="button";b.textContent=n;
-if(d<=today){b.disabled=true}
+if(d<=today||!H[d.getDay()]||off(d)||rain[key(d)]){b.disabled=true;if(rain[key(d)]){b.title="Rain forecast"}else if(off(d)){b.title="Unavailable (holiday)"}}
 if(+d===+today){b.classList.add("tod")}
 if(sel&&+d===+sel){b.classList.add("sel")}
-b.addEventListener("click",function(){sel=d;inp.value=fmt(d);S.textContent="Selected: "+fmt(d);draw()});g.appendChild(b)})(i)}
+b.addEventListener("click",function(){sel=d;tm=null;upd();draw();slots()});g.appendChild(b)})(i)}
 P.disabled=cur<=new Date(today.getFullYear(),today.getMonth(),1);N.disabled=new Date(cur.getFullYear(),cur.getMonth()+1,1)>=max}
 P.addEventListener("click",function(){cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);draw()});
 N.addEventListener("click",function(){cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);draw()});
-draw()})();
+draw();
+var SNAP={now:{t:8,c:"cloud"},days:[["2026-12-06",9,"cloud",20],["2026-12-07",7,"cloud",10],["2026-12-08",9,"cloud",10],["2026-12-09",12,"cloud",20],["2026-12-10",12,"rain",55],["2026-12-11",7,"part",5],["2026-12-12",6,"part",5],["2026-12-13",7,"part",15]]};
+var CL="M7 17h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7 8.7 4.2 4.2 0 0 0 7 17z";
+function icon(k,z){var o='<svg viewBox="0 0 24 24" width="'+z+'" height="'+z+'" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+if(k==="sun"){return o+'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>'}
+if(k==="part"){return o+'<circle cx="8" cy="8" r="3"/><path d="M8 2v1M2 8h1M3.5 3.5l.7.7M12.5 3.5l-.7.7"/><path transform="translate(3 3)" d="'+CL+'"/></svg>'}
+if(k==="rain"){return o+'<path transform="translate(0 -3)" d="'+CL+'"/><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3"/></svg>'}
+return o+'<path d="'+CL+'"/></svg>'}
+var NM={sun:"Clear",part:"Partly cloudy",cloud:"Cloudy",rain:"Rain"};
+function wmo(c){if(c===0){return"sun"}if(c<=2){return"part"}if(c<=48){return"cloud"}return"rain"}
+function showWx(now,days,label){document.getElementById("wxI").innerHTML=icon(now.c,44);document.getElementById("wxT").textContent=now.t+"\u00b0C";document.getElementById("wxD").textContent="Kings Hill, Kent \u00b7 "+NM[now.c];
+var f=document.getElementById("wxF");f.innerHTML="";var n=0;
+days.forEach(function(r){var d=new Date(r[0]+"T00:00:00"),w=d.getDay();if(n<3&&d>today&&(w===5||w===6||w===0)){n++;var c=document.createElement("div");c.className="wxc";var a=document.createElement("span");a.textContent=d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric"});var i=document.createElement("span");i.innerHTML=icon(r[2],26);var b=document.createElement("span");b.textContent=r[1]+"\u00b0 \u00b7 "+r[3]+"% rain";c.appendChild(a);c.appendChild(i);c.appendChild(b);f.appendChild(c)}});
+document.getElementById("wxS").textContent=label}
+showWx(SNAP.now,SNAP.days,"Forecast from 6 Dec. Updates live when available.");
+try{fetch("https://api.open-meteo.com/v1/forecast?latitude=51.28&longitude=0.40&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,precipitation_probability_max,precipitation_sum&timezone=Europe%2FLondon&forecast_days=16").then(function(r){return r.json()}).then(function(j){var dd=j.daily,arr=[];dd.time.forEach(function(k,i){arr.push([k,Math.round(dd.temperature_2m_max[i]),wmo(dd.weather_code[i]),dd.precipitation_probability_max[i]]);if(dd.precipitation_probability_max[i]>=50||dd.precipitation_sum[i]>=1){rain[k]=1}});showWx({t:Math.round(j.current.temperature_2m),c:wmo(j.current.weather_code)},arr,"Live forecast for Kings Hill");if(sel&&rain[key(sel)]){sel=null;tm=null;inp.value="";S.textContent="That date now has rain forecast. Please choose another.";slots()}draw()}).catch(function(){})}catch(e){}
+})();
+(function(){var n=document.querySelector("nav"),b=document.getElementById("tb");function c(o){n.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");b.textContent=o?"Close":"Menu"}b.addEventListener("click",function(e){e.stopPropagation();c(!n.classList.contains("open"))});document.querySelectorAll("nav ul a").forEach(function(a){a.addEventListener("click",function(){c(false)})});document.addEventListener("click",function(e){if(!n.contains(e.target)){c(false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c(false)}})})();
 </script>
 </body>
 </html>
