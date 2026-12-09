@@ -144,6 +144,8 @@ nav ul li{border-bottom:1px solid var(--ln)}nav ul li:last-child{border-bottom:0
 .ssum{margin-top:26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border:1px solid var(--ln);padding:18px 22px;background:var(--bg);color:var(--si);font-size:15px}
 .shoot .notice{max-width:none}
 .skeys{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.sk{border:1px solid var(--ln);background:var(--card);padding:22px 8px;text-align:center;transition:.3s}.skl{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mu);margin-bottom:8px}.skv{display:block;font:500 clamp(24px,5vw,40px) "Cormorant Garamond",Georgia,serif;color:var(--sky)}.skeys.on .sk{border-color:var(--sky)}
+.sp.free .spp .amt{text-decoration:line-through;opacity:.5}.spp .fz{display:none;color:var(--sky);margin-left:8px}.sp.free .spp .fz{display:inline}.frn{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin:-8px 0 14px}.frn:empty{display:none}
+.skeys{gap:18px}.sk{padding:24px 12px}.opts{display:flex;gap:6px;justify-content:center;margin-top:14px;flex-wrap:wrap}.opts button{background:none;border:1px solid var(--ln);color:var(--si);padding:8px 11px;font:inherit;font-size:12px;cursor:pointer}.opts button:hover{border-color:var(--sky)}.opts button.on{background:var(--sky);border-color:var(--sky);color:#05070b}.skf{display:block;margin-top:12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}.skf:empty{display:none}.sk.free{border-color:var(--sky);box-shadow:0 0 30px rgba(127,184,230,.14)}@media(max-width:560px){.skeys{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -173,21 +175,22 @@ nav ul li{border-bottom:1px solid var(--ln)}nav ul li:last-child{border-bottom:0
 
 <section id="packages"><div class="wrap">
 <div class="eyebrow rev">Our Packages</div><h2 class="rev">Clear pricing. Exceptional results.</h2>
-<p class="lead rev">Choose the drone we’ll shoot with, then request your date below.</p><div class="notice rev"><b>Not a drone sale.</b> You are booking an aerial photography and videography service. We fly the drone and send you your finished photos and videos. Nothing is shipped, and “free digital delivery” means your files are sent to you online at no extra cost.</div>
+<p class="lead rev">Choose the drone we’ll shoot with, then request your date below.</p><div class="notice rev"><b>Not a drone sale.</b> You are booking an aerial photography and videography service. We fly the drone and send you your finished photos and videos. Nothing is shipped, and “free digital delivery” means your files are sent to you online at no extra cost.</div><div class="notice rev" style="margin-top:12px"><b>Included free.</b> Choose the DJI Mini SE 2 and the Basic shoot package is free. Choose the DJI Neo 2 and Standard is free. Choose the DJI Mini 3 and Premium is free. The DJI Neo 2 and DJI Mini 3 are coming soon: you can request them now and we’ll confirm availability.</div>
 <div class="plans">
 <div class="plan pop rev"><span class="tag">Available Now</span><span class="fd">Free digital delivery</span><div class="kick">Aerial shoot using the</div><h3>DJI Mini SE 2</h3><div class="price">£30 <small>per shoot</small></div><ul>
 <li>Camera: 2.7K at 30 fps, 12MP</li><li>Flight time: 31 minutes</li><li>Obstacle sensing: downwards sensors only, no obstacle avoidance</li><li>Wind resistance: Level 5 (8.5–10.5 m/s)</li><li>Gimbal: 3-axis mechanical stabilisation</li><li>Camera sensor: 1/2.3-inch CMOS</li><li>Photo formats: JPEG and RAW</li></ul>
-<a href="#book" data-pkg="DJI Mini SE 2 shoot – £30" class="btn fill">Book a Shoot</a></div>
+<a href="#shoot" data-pkg="DJI Mini SE 2 shoot – £30" class="btn fill">Book a Shoot</a></div>
 <div class="plan rev"><span class="fd">Free digital delivery</span><div class="kick">Aerial shoot using the</div><h3>DJI Neo 2</h3><div class="soon">Coming soon</div><div class="price">£50 <small>per shoot</small></div><ul>
 <li>Camera: 12MP, 4K up to 60 fps (100 fps slow motion)</li><li>Flight time: 19 minutes</li><li>Obstacle sensing: omnidirectional obstacle sensing</li><li>Wind resistance: Level 5</li><li>Gimbal: 2-axis mechanical stabilisation</li><li>Camera sensor: 1/2-inch CMOS</li></ul>
-<span class="btn off" aria-disabled="true">Coming Soon</span></div>
+<a href="#shoot" data-pkg="DJI Neo 2 shoot – coming soon" class="btn">Select (Coming Soon)</a></div>
 <div class="plan rev"><span class="fd">Free digital delivery</span><div class="kick">Aerial shoot using the</div><h3>DJI Mini 3</h3><div class="soon">Coming soon</div><div class="price">£60 <small>per shoot</small></div><ul>
 <li>Camera: 48MP, 4K up to 30 fps</li><li>Flight time: 38 minutes</li><li>Obstacle sensing: downwards only</li><li>Wind resistance: Level 5</li><li>Gimbal: 3-axis</li><li>Camera sensor: 1/1.3-inch CMOS</li></ul>
-<span class="btn off" aria-disabled="true">Coming Soon</span></div>
+<a href="#shoot" data-pkg="DJI Mini 3 shoot – coming soon" class="btn">Select (Coming Soon)</a></div>
 </div><div class="shoot rev" id="shoot"><div class="eyebrow">Shoot Packages</div><h3 class="sh">Choose how much we capture</h3>
 <p class="lead">Pick the shoot size that suits your project. Choosing a drone or a package is free, and nothing is charged online.</p>
-<div class="sgrid" role="radiogroup" aria-label="Shoot package"><label class="sp"><input type="radio" name="shoot" value="Basic – £5"><span class="spc"><b class="spn">Basic</b><span class="spp">£5 <small>per shoot</small></span><ul><li>15 minutes of flight time</li><li>5 videos</li><li>5 photos</li></ul><span class="sel"><span class="no">Select this package</span><span class="yes">Selected</span></span></span></label><label class="sp"><input type="radio" name="shoot" value="Standard – £10"><span class="spc"><b class="spn">Standard</b><span class="spp">£10 <small>per shoot</small></span><ul><li>30 minutes of flight time</li><li>10 videos</li><li>15 photos</li></ul><span class="sel"><span class="no">Select this package</span><span class="yes">Selected</span></span></span></label><label class="sp pr"><input type="radio" name="shoot" value="Premium – £15"><span class="spc"><b class="spn">Premium</b><span class="spp">£15 <small>per shoot</small></span><ul><li>45 minutes of flight time</li><li>15 videos</li><li>25 photos</li></ul><span class="sel"><span class="no">Select this package</span><span class="yes">Selected</span></span></span></label></div>
-<div class="skeys" id="skeys" aria-live="polite"><div class="sk"><span class="skl">Flight time</span><b class="skv" id="skF">–</b></div><div class="sk"><span class="skl">Videos</span><b class="skv" id="skV">–</b></div><div class="sk"><span class="skl">Photos</span><b class="skv" id="skP">–</b></div></div>
+<div class="sgrid" role="radiogroup" aria-label="Shoot package"><label class="sp"><input type="radio" name="shoot" value="Basic – £5"><span class="spc"><b class="spn">Basic</b><span class="spp"><span class="amt">£5</span><span class="fz">FREE</span> <small>per shoot</small></span><span class="frn"></span><ul><li>15 minutes of flight time</li><li>5 videos</li><li>5 photos</li></ul><span class="sel"><span class="no">Select this package</span><span class="yes">Selected</span></span></span></label><label class="sp"><input type="radio" name="shoot" value="Standard – £10"><span class="spc"><b class="spn">Standard</b><span class="spp"><span class="amt">£10</span><span class="fz">FREE</span> <small>per shoot</small></span><span class="frn"></span><ul><li>30 minutes of flight time</li><li>10 videos</li><li>15 photos</li></ul><span class="sel"><span class="no">Select this package</span><span class="yes">Selected</span></span></span></label><label class="sp pr"><input type="radio" name="shoot" value="Premium – £15"><span class="spc"><b class="spn">Premium</b><span class="spp"><span class="amt">£15</span><span class="fz">FREE</span> <small>per shoot</small></span><span class="frn"></span><ul><li>45 minutes of flight time</li><li>15 videos</li><li>25 photos</li></ul><span class="sel"><span class="no">Select this package</span><span class="yes">Selected</span></span></span></label></div>
+<p class="calnote" style="margin-top:28px">Or build your own: choose flight time, videos and photos separately. Choose a drone and you get its whole matching package free.</p>
+<div class="skeys" id="skeys"><div class="sk" data-k="fl"><span class="skl">Flight time</span><b class="skv">–</b><div class="opts"><button type="button" data-i="0">15 min</button><button type="button" data-i="1">30 min</button><button type="button" data-i="2">45 min</button></div><span class="skf"></span></div><div class="sk" data-k="vd"><span class="skl">Videos</span><b class="skv">–</b><div class="opts"><button type="button" data-i="0">5</button><button type="button" data-i="1">10</button><button type="button" data-i="2">15</button></div><span class="skf"></span></div><div class="sk" data-k="ph"><span class="skl">Photos</span><b class="skv">–</b><div class="opts"><button type="button" data-i="0">5</button><button type="button" data-i="1">15</button><button type="button" data-i="2">25</button></div><span class="skf"></span></div></div>
 <div class="ssum"><div id="ssT">No shoot package selected yet.</div><a href="#book" class="btn fill">Continue to Booking</a></div>
 <div class="notice"><b>No payment is taken on this website.</b> Selecting a drone or a shoot package is free. Send your booking enquiry and we’ll confirm it with you, then arrange payment by bank transfer or cash.</div></div></div></section>
 
@@ -225,7 +228,7 @@ nav ul li{border-bottom:1px solid var(--ln)}nav ul li:last-child{border-bottom:0
 <div><label for="p">Phone number</label><input id="p" type="tel" autocomplete="tel"></div>
 <div><label for="t">Type of project</label><select id="t"><option>Property</option><option>Landscape</option><option>Coastline</option><option>Business / brand</option><option>Social media content</option><option>Other</option></select></div>
 <div><label for="d">Preferred date</label><input id="d" readonly placeholder="Choose a date in the calendar below"></div>
-<div><label for="k">Drone</label><select id="k"><option>DJI Mini SE 2 shoot – £30</option><option disabled>DJI Neo 2 shoot – coming soon</option><option disabled>DJI Mini 3 shoot – coming soon</option><option>Not sure yet</option></select></div><div class="full"><label for="sp">Shoot package</label><select id="sp"><option>Not chosen yet</option><option>Basic – £5</option><option>Standard – £10</option><option>Premium – £15</option></select></div>
+<div><label for="k">Drone</label><select id="k"><option>DJI Mini SE 2 shoot – £30</option><option>DJI Neo 2 shoot – coming soon</option><option>DJI Mini 3 shoot – coming soon</option><option>Not sure yet</option></select></div><div class="full"><label for="sp">Shoot package</label><select id="sp"><option>Not chosen yet</option><option>Basic – £5</option><option>Standard – £10</option><option>Premium – £15</option><option>Custom mix – price confirmed by us</option></select></div>
 <div class="full"><label>Select your preferred date</label>
 <div class="calbox"><div class="calwrap"><div class="calL"><div class="calh"><button type="button" id="calP" aria-label="Previous month">‹</button><b id="calT"></b><button type="button" id="calN" aria-label="Next month">›</button></div>
 <div class="cg" id="calG"></div></div><div class="calR"><div class="wx"><div class="wxn"><span id="wxI"></span><div><b id="wxT">--</b><div class="calnote" id="wxD" style="margin:0">Kings Hill, Kent</div></div></div><div class="wxd" id="wxF"></div><div class="calnote" id="wxS"></div></div><div class="clk"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Choose a time</span></div><div class="slots" id="calSl"><div class="calnote">Select a date first.</div></div></div></div>
@@ -242,6 +245,8 @@ nav ul li{border-bottom:1px solid var(--ln)}nav ul li:last-child{border-bottom:0
 <section id="faq"><div class="wrap" style="max-width:820px">
 <div class="eyebrow rev">FAQ</div><h2 class="rev">Questions, answered.</h2>
 <div style="margin-top:40px">
+<details><summary>Can I choose flight time, videos and photos separately?</summary><p>Yes. Pick your flight time, videos and photos separately, or choose a ready-made shoot package. Selecting a drone gives you its whole matching package free, and each item you choose that matches your drone is free. Anything else is free to request and we’ll confirm the price in our reply.</p></details>
+<details><summary>What is included free with each drone?</summary><p>Each drone has a matching shoot package that is free when you select both: DJI Mini SE 2 includes Basic, DJI Neo 2 includes Standard and DJI Mini 3 includes Premium. DJI Neo 2 and DJI Mini 3 are coming soon, so you can request them now and we’ll confirm availability.</p></details>
 <details><summary>Am I charged when I select a package?</summary><p>No. Selecting a drone or a shoot package is free, and no payment is taken on this website. Once you send your enquiry we’ll confirm your booking, then arrange payment by bank transfer or cash.</p></details>
 <details><summary>Am I buying a drone?</summary><p>No. You are booking Above The Clouds to fly the drone and capture your photos and videos. The drone names show which camera we will use. “Free digital delivery” means we send you your finished files online at no extra cost, and nothing is shipped.</p></details>
 <details><summary>Where do you operate?</summary><p>Above The Clouds is currently available in Kings Hill, Kent, UK only.</p></details>
@@ -270,7 +275,7 @@ document.querySelectorAll(".ph").forEach(function(p){p.classList.toggle("hide",b
 document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
 var v=function(i){return document.getElementById(i).value.trim()};
 var pm=(document.querySelector('input[name=pay]:checked')||{}).value||"Not chosen";
-var body="New enquiry from the Above The Clouds website\n\nName: "+v("n")+"\nEmail: "+v("e")+"\nPhone: "+(v("p")||"Not given")+"\nProject type: "+v("t")+"\nPreferred date: "+(v("d")||"Not chosen")+"\nDrone: "+v("k")+"\nShoot package: "+v("sp")+"\nPayment method: "+pm+"\n\nMessage:\n"+(v("m")||"(none)");
+var body="New enquiry from the Above The Clouds website\n\nName: "+v("n")+"\nEmail: "+v("e")+"\nPhone: "+(v("p")||"Not given")+"\nProject type: "+v("t")+"\nPreferred date: "+(v("d")||"Not chosen")+"\nDrone: "+v("k")+"\nShoot package: "+v("sp")+(window.atcFree?window.atcFree():"")+"\nPayment method: "+pm+"\n\nMessage:\n"+(v("m")||"(none)");
 var sub="Enquiry from "+v("n")+" - "+v("k");
 document.getElementById("mailA").href="mailto:abovethecloudsdm@gmail.com?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body);
 document.getElementById("mailT").value="To: abovethecloudsdm@gmail.com\nSubject: "+sub+"\n\n"+body;
@@ -319,12 +324,36 @@ showWx(SNAP.now,SNAP.days,"Forecast from 6 Dec. Updates live when available.");
 try{fetch("https://api.open-meteo.com/v1/forecast?latitude=51.28&longitude=0.40&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,precipitation_probability_max,precipitation_sum&timezone=Europe%2FLondon&forecast_days=16").then(function(r){return r.json()}).then(function(j){var dd=j.daily,arr=[];dd.time.forEach(function(k,i){arr.push([k,Math.round(dd.temperature_2m_max[i]),wmo(dd.weather_code[i]),dd.precipitation_probability_max[i]]);if(dd.precipitation_probability_max[i]>=50||dd.precipitation_sum[i]>=1){rain[k]=1}});showWx({t:Math.round(j.current.temperature_2m),c:wmo(j.current.weather_code)},arr,"Live forecast for Kings Hill");if(sel&&rain[key(sel)]){sel=null;tm=null;inp.value="";S.textContent="That date now has rain forecast. Please choose another.";slots()}draw()}).catch(function(){})}catch(e){}
 })();
 (function(){var n=document.querySelector("nav"),b=document.getElementById("tb");function c(o){n.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false");b.textContent=o?"Close":"Menu"}b.addEventListener("click",function(e){e.stopPropagation();c(!n.classList.contains("open"))});document.querySelectorAll("nav ul a").forEach(function(a){a.addEventListener("click",function(){c(false)})});document.addEventListener("click",function(e){if(!n.contains(e.target)){c(false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){c(false)}})})();
-(function(){var r=document.querySelectorAll("input[name=shoot]"),sel=document.getElementById("sp"),T=document.getElementById("ssT");
-var D={"Basic – £5":"15 minutes of flight time, 5 videos, 5 photos","Standard – £10":"30 minutes of flight time, 10 videos, 15 photos","Premium – £15":"45 minutes of flight time, 15 videos, 25 photos"};
-var B={"Basic – £5":["15 min","5","5"],"Standard – £10":["30 min","10","15"],"Premium – £15":["45 min","15","25"]};
-function show(v){T.textContent=v?"Selected: "+v+" ("+D[v]+"). Free to select, nothing is charged online.":"No shoot package selected yet.";var b=B[v]||["–","–","–"];document.getElementById("skF").textContent=b[0];document.getElementById("skV").textContent=b[1];document.getElementById("skP").textContent=b[2];document.getElementById("skeys").classList.toggle("on",!!B[v])}
-r.forEach(function(x){x.addEventListener("change",function(){sel.value=x.value;show(x.value)})});
-sel.addEventListener("change",function(){var m=null;r.forEach(function(x){x.checked=(x.value===sel.value);if(x.checked){m=x.value}});show(m)});
+(function(){var K=document.getElementById("k"),SP=document.getElementById("sp"),R=document.querySelectorAll("input[name=shoot]"),T=document.getElementById("ssT"),BX=document.querySelectorAll(".sk");
+var MAP={"DJI Mini SE 2 shoot – £30":0,"DJI Neo 2 shoot – coming soon":1,"DJI Mini 3 shoot – coming soon":2};
+var PK=["Basic – £5","Standard – £10","Premium – £15"],INV=["DJI Mini SE 2","DJI Neo 2","DJI Mini 3"];
+var V={fl:["15 minutes","30 minutes","45 minutes"],vd:["5","10","15"],ph:["5","15","25"]};
+var LB={fl:"flight time",vd:"videos",ph:"photos"},ORD=["fl","vd","ph"],st={fl:null,vd:null,ph:null};
+function dn(v){return v.replace(" shoot – £30","").replace(" shoot – coming soon","")}
+function same(){var a=st.fl;return a!==null&&a===st.vd&&a===st.ph?a:null}
+function txt(k){return k==="fl"?V.fl[st.fl]+" flight time":V[k][st[k]]+" "+LB[k]}
+window.atcFree=function(){var di=MAP[K.value],o=[],f=[];ORD.forEach(function(k){if(st[k]!==null){o.push(txt(k));if(st[k]===di){f.push(LB[k])}}});
+if(!o.length){return""}return " | Chosen: "+o.join(", ")+(f.length===3?" (all included free with "+dn(K.value)+")":f.length?" (free with "+dn(K.value)+": "+f.join(", ")+")":"")};
+function render(){var di=MAP[K.value],dname=dn(K.value);
+BX.forEach(function(b){var k=b.dataset.k,i=st[k];b.querySelector(".skv").textContent=i===null?"–":V[k][i];
+b.querySelectorAll(".opts button").forEach(function(o){o.classList.toggle("on",+o.dataset.i===i)});
+var fr=i!==null&&i===di;b.classList.toggle("free",fr);b.querySelector(".skf").textContent=fr?"Free with "+dname:""});
+var s=same();
+R.forEach(function(x){x.checked=(s!==null&&x.value===PK[s]);var l=x.closest(".sp"),n=l.querySelector(".frn"),o=di!==undefined&&PK[di]===x.value;l.classList.toggle("free",o&&x.checked);n.textContent=o?"Free with "+dname:""});
+var any=ORD.some(function(k){return st[k]!==null});
+SP.value=s!==null?PK[s]:(any?"Custom mix – price confirmed by us":"Not chosen yet");
+if(s!==null){T.textContent="Selected: "+PK[s]+" ("+V.fl[s]+" flight time, "+V.vd[s]+" videos, "+V.ph[s]+" photos). "+(di===s?"Included free with "+dname+", nothing is charged online.":"Free to select, nothing is charged online. Pair it with the "+INV[s]+" to get it free.")}
+else if(any){var o=[],f=[];ORD.forEach(function(k){if(st[k]!==null){o.push(txt(k));if(st[k]===di){f.push(LB[k])}}});
+T.textContent="Custom selection: "+o.join(", ")+". "+(f.length?"Free with "+dname+": "+f.join(", ")+". ":"")+"Nothing is charged online. We’ll confirm the price for anything that isn’t free in our reply."}
+else{T.textContent="No shoot package selected yet."}}
+function setAll(i){st.fl=st.vd=st.ph=i}
+R.forEach(function(x){x.addEventListener("change",function(){setAll(PK.indexOf(x.value));render()})});
+SP.addEventListener("change",function(){var i=PK.indexOf(SP.value);if(i>-1){setAll(i)}else if(SP.value==="Not chosen yet"){setAll(null)}render()});
+BX.forEach(function(b){b.querySelectorAll(".opts button").forEach(function(o){o.addEventListener("click",function(){var k=b.dataset.k,i=+o.dataset.i;st[k]=st[k]===i?null:i;render()})})});
+function drone(){var i=MAP[K.value];if(i!==undefined){setAll(i)}render()}
+K.addEventListener("change",drone);
+document.querySelectorAll("[data-pkg]").forEach(function(a){a.addEventListener("click",function(){K.value=a.dataset.pkg;drone()})});
+render();
 })();
 </script>
 </body>
